@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+paper-ai/venv/
+paper-ai/__pycache__/
+paper-ai/app/__pycache__/
+
+# Build outputs
+paper-dash/dist/
+paper-dash/.vite/
+paper-app/.expo/
+paper-app/dist/
+paper-app/web-build/
+
+# Data
+paper-ai/uploads/*
+paper-ai/data/*.db
+paper-ai/data/*.db-journal
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo
+paper-app/*.jks
+paper-app/*.p12
+paper-app/*.key
+paper-app/*.mobileprovision
+paper-app/*.orig
